@@ -22,3 +22,7 @@ mvn test
 ## 自动合并验证
 
 本分支用于验证 PR 在 `tests` 工作流成功后由 `auto-merge` 工作流自动 squash merge。
+
+## Jenkins CI 验证
+
+本提交用于触发 Jenkins Freestyle 任务的 Poll SCM 轮询，并由 `gh pr create` 自动创建到 main 的 PR。
