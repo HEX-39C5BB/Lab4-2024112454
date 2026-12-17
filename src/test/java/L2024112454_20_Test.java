@@ -36,7 +36,7 @@ public class L2024112454_20_Test {
      */
     @Test
     public void testSingleNode() {
-        assertRoots(1, new int[][] {}, 0);
+        assertRoots(1, new int[][] {}, 1); // 故意写错期望值，用于演示 CI 失败
     }
 
     /**
