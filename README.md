@@ -18,3 +18,7 @@ mvn test
 ## 自动合并
 
 `auto-merge` 工作流由 `tests` 工作流完成后触发；当 `tests` 由 pull request 触发且成功时，使用 `gh pr merge --squash` 合并对应的 open PR。
+
+## 自动合并验证
+
+本分支用于验证 PR 在 `tests` 工作流成功后由 `auto-merge` 工作流自动 squash merge。
